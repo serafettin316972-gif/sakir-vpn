@@ -382,7 +382,7 @@ namespace SakirVpn
             if (!_isConnected) return;
 
             var elapsed = DateTime.Now - _connectedSince;
-            lblDuration.Text = $"Süre: {elapsed:hh\:mm\:ss}";
+            lblDuration.Text = "Süre: " + elapsed.ToString(@"hh\:mm\:ss");
 
             var (rx, tx) = _wgService.GetTunnelTraffic();
             if (_lastBytesRx > 0 && rx >= _lastBytesRx)
